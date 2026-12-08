@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f136855a9e71a5749b5488c50f3fa158, type: 3}
+  m_Name: UpgradeQuotaCD
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeInfo
+  upgradeName: 
+  description: 
+  price: 5
+  type: 0
+  operation: 0
+  value: 0
+  requiredUpgrades: []
