@@ -8,6 +8,7 @@ TagManager:
   - Kids
   - Dog
   - Wife
+  - Shelf
   layers:
   - Default
   - TransparentFX

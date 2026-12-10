@@ -173,6 +173,7 @@ GameObject:
   - component: {fileID: 3027724877963339313}
   - component: {fileID: 2480833432194303152}
   - component: {fileID: 4231236452297851359}
+  - component: {fileID: 8040217128282146558}
   m_Layer: 0
   m_Name: collar
   m_TagString: Dog
@@ -260,6 +261,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ea9cea0b095d5645847273ac451ed65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ForceSpawn
+  minForce: 4
+  maxForce: 8
+  minSpinForce: 0
+  maxSpinForce: 1.5
 --- !u!65 &4231236452297851359
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -281,6 +286,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.09915966, y: 0.013442278, z: 0.10679441}
   m_Center: {x: 0.0004016906, y: -0.000014339387, z: 0.0023658515}
+--- !u!114 &8040217128282146558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1619756725969572065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c20d09b3ac619264abf3da40829d2c4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShelfItem
+  itemID: 1
 --- !u!1 &2031409341488673384
 GameObject:
   m_ObjectHideFlags: 0

@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3898227354273109840}
   - component: {fileID: 4588958199365305592}
   - component: {fileID: 7920223474070178469}
+  - component: {fileID: -926438392636336742}
   m_Layer: 0
   m_Name: ToyBone
   m_TagString: Dog
@@ -101,6 +102,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ea9cea0b095d5645847273ac451ed65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ForceSpawn
+  minForce: 4
+  maxForce: 8
+  minSpinForce: 0
+  maxSpinForce: 1.5
 --- !u!136 &7920223474070178469
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -124,6 +129,19 @@ CapsuleCollider:
   m_Height: 5.1621747
   m_Direction: 0
   m_Center: {x: 0.5846792, y: -0.046837218, z: 0}
+--- !u!114 &-926438392636336742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5064895325355149857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c20d09b3ac619264abf3da40829d2c4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShelfItem
+  itemID: 2
 --- !u!1001 &574679323923602731
 PrefabInstance:
   m_ObjectHideFlags: 0

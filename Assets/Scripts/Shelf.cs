@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.Events;
 
+
 public class Shelf : MonoBehaviour
 {
     [SerializeField] private string ItemTag;
@@ -11,11 +12,16 @@ public class Shelf : MonoBehaviour
 
     public UnityEvent IncreaseObj;
 
-    public Action<int> OnItemEntered;
+    public UnityEvent<ItemID> OnItemEntered;
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag(ItemTag))
+        ItemCheck(other);
+    }
+
+    private void ItemCheck(Collider other)
+    {
+          if (other.CompareTag(ItemTag))
         {
             var drag = other.GetComponent<DragAndDrop>();
             if (drag != null)
@@ -28,31 +34,25 @@ public class Shelf : MonoBehaviour
                 {
                     //rb.isKinematic = false;
                     rb.useGravity = true;
-                    if(si.ItemID == 1)
+                    switch (si.ItemID)
                     {
-                        rb.transform.position = PosObj1.transform.position;
-                        rb.transform.rotation = PosObj1.transform.rotation;
-                      
+                        case ItemID.Left:
+                            rb.transform.position = PosObj1.transform.position;
+                            rb.transform.rotation = PosObj1.transform.rotation;
+                        break;
+                        case ItemID.Midle:
+                            rb.transform.position = PosObj2.transform.position;
+                            rb.transform.rotation = PosObj2.transform.rotation;
+                        break;
+                        case ItemID.Right:
+                            rb.transform.position = PosObj3.transform.position;
+                            rb.transform.rotation = PosObj3.transform.rotation;
+                        break;
                     }
-                    else if(si.ItemID == 2)
-                    {
-                        rb.transform.position = PosObj2.transform.position;
-                        rb.transform.rotation = PosObj2.transform.rotation;
-                        
-                    }
-                    else if(si.ItemID == 3)
-                    {
-                        rb.transform.position = PosObj3.transform.position;
-                        rb.transform.rotation = PosObj3.transform.rotation;
-                       
-                    }
-                    Destroy(drag);
+                    drag.enabled = false;
                     
                 }
                 rb.constraints = RigidbodyConstraints.FreezeAll;
-                Debug.Log($"[DragAndDrop] OnMouseDown on {name}");
-                OnItemEntered?.Invoke(si.ItemID);
-                IncreaseObj.Invoke();
             }
         }
     }

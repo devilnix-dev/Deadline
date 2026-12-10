@@ -1,9 +1,15 @@
 using UnityEngine;
+public enum ItemID
+{
+    Left,
+    Midle,
+    Right
+}
 
 public class ShelfItem : MonoBehaviour
 {
-    [SerializeField] private int itemID;
-    public int ItemID
+    [SerializeField] private ItemID itemID;
+    public ItemID ItemID
     {
         get => itemID;
     }

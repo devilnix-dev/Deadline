@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f136855a9e71a5749b5488c50f3fa158, type: 3}
   m_Name: UpgradeQuotaCD
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeInfo
-  upgradeName: 
-  description: 
+  upgradeName: "\u041A\u0414 \u043A\u0432\u043E\u0442\u044B"
+  description: "\u0423\u0432\u0435\u043B\u0438\u0447\u0438\u0432\u0430\u0435\u0442 \u0432\u0440\u0435\u043C\u044F \u0434\u043B\u044F \u0441\u0434\u0430\u0447\u0438 \u043A\u0432\u043E\u0442\u044B"
   price: 5
   type: 0
-  operation: 0
-  value: 0
-  requiredUpgrades: []
+  value: 30

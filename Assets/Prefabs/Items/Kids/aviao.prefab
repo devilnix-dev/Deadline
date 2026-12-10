@@ -185,7 +185,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c20d09b3ac619264abf3da40829d2c4b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShelfItem
-  itemID: 3
+  itemID: 0
 --- !u!65 &7529019605790907126
 BoxCollider:
   m_ObjectHideFlags: 0

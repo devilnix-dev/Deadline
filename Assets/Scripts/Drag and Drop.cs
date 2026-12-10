@@ -10,13 +10,13 @@ public class DragAndDrop : MonoBehaviour
     private float zCoord;
     private bool isDragging;
 
-private void Awake()
-{
-    rb = GetComponent<Rigidbody>();
-    cam = Camera.main;
-    rb.interpolation = RigidbodyInterpolation.Interpolate;
-    rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
-}
+    private void Awake()
+    {
+        rb = GetComponent<Rigidbody>();
+        cam = Camera.main;
+        rb.interpolation = RigidbodyInterpolation.Interpolate;
+        rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
+    }
 
     private void OnMouseDown()
     {
@@ -32,20 +32,20 @@ private void Awake()
     }
 
 
-private void FixedUpdate()
-{
-    if (!isDragging) return;
+    private void FixedUpdate()
+    {
+        if (!isDragging) return;
 
-    targetPos = GetMouseWorldPos() + offset;
+        targetPos = GetMouseWorldPos() + offset;
 
-    Vector3 desired = GetMouseWorldPos() + offset;
-    targetPos = Vector3.Lerp(targetPos, desired, 1f - Mathf.Exp(-20f * Time.fixedDeltaTime));
+        Vector3 desired = GetMouseWorldPos() + offset;
+        targetPos = Vector3.Lerp(targetPos, desired, 1f - Mathf.Exp(-20f * Time.fixedDeltaTime));
 
-    Vector3 toTarget = targetPos - rb.position;
-    Vector3 desiredVelocity = Vector3.ClampMagnitude(toTarget / Time.fixedDeltaTime, 20f);
-    rb.linearVelocity = desiredVelocity;
-    rb.angularVelocity = Vector3.zero;
-}
+        Vector3 toTarget = targetPos - rb.position;
+        Vector3 desiredVelocity = Vector3.ClampMagnitude(toTarget / Time.fixedDeltaTime, 20f);
+        rb.linearVelocity = desiredVelocity;
+        rb.angularVelocity = Vector3.zero;
+    }
 
     private void OnMouseUp()
     {

@@ -146,6 +146,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 314448396583984614, guid: 9838a5bf793f9fe41aefea4dfab861ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1831883873035104821}
+    - targetCorrespondingSourceObject: {fileID: 314448396583984614, guid: 9838a5bf793f9fe41aefea4dfab861ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4865460587468777036}
   m_SourcePrefab: {fileID: 100100000, guid: 9838a5bf793f9fe41aefea4dfab861ff, type: 3}
 --- !u!1 &5510035823772105962 stripped
 GameObject:
@@ -339,6 +342,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &4865460587468777036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5510035823772105962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24a2dda7ff588f24eb40f0fd36516e37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerDetector
+  targetTag: Document
 --- !u!4 &5737594964225148647 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9838a5bf793f9fe41aefea4dfab861ff, type: 3}

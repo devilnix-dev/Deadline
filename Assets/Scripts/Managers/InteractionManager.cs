@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class InteractionManager : MonoBehaviour
 {
-    [SerializeField] public int maxObjects = 2;
+    [SerializeField] public int maxObjects = 1;
     
     public static InteractionManager Instance { get; private set; }
 

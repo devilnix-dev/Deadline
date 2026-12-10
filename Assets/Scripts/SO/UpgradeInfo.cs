@@ -10,13 +10,6 @@ public enum UpgradeType
     ShelfSpeed     // SetGlobalSpeed
 }
 
-public enum ModifyOperation
-{
-    Add,      
-    Subtract,  
-    Set,       
-}
-
 [CreateAssetMenu(fileName = "UpgradeInfo", menuName = "Upgrades/UpgradeInfo")]
 public class UpgradeInfo : ScriptableObject
 {
@@ -29,6 +22,5 @@ public class UpgradeInfo : ScriptableObject
 
     [Header("Effect")]
     public UpgradeType type;
-    public ModifyOperation operation = ModifyOperation.Add;
     public float value;           
 }

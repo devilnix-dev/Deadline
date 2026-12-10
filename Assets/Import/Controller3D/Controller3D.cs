@@ -8,7 +8,7 @@ using UnityEngine;
  *  @owner Thomas Jacobs.
  *  @link https://thomasjacobs.itch.io/unity-first-person-controller
  */
-[RequireComponent(typeof(Rigidbody))] public sealed class Controller3D : MonoBehaviour
+[RequireComponent(typeof(Rigidbody))] public sealed class Controller3D : Singleton<Controller3D>
 {
     //Attributes:
     [Header("Jump Settings:")]
@@ -38,8 +38,9 @@ using UnityEngine;
     private bool IsGrounded => Physics.Raycast(transform.position, -transform.up, m_raycastLength);
 
     //Methods:
-    void Awake()
+    private void Awake()
     {
+        base.Awake();
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
         //Initialise component variables.

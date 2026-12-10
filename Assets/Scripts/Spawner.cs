@@ -15,7 +15,7 @@ public class Spawner : MonoBehaviour
     private int randomID;
     public void Awake()
     {
-        randomID = Random.Range(0, Items.Length - 1);
+        randomID = Random.Range(0, Items.Length);
         rollChance = Random.Range(0, 1f);
         animator = gameObject.GetComponent<Animator>();
         animator.speed = 0.2f; 

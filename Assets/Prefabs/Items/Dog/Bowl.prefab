@@ -70,6 +70,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ea9cea0b095d5645847273ac451ed65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ForceSpawn
+  minForce: 4
+  maxForce: 8
+  minSpinForce: 0
+  maxSpinForce: 1.5
 --- !u!54 &7256207513002071759
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -121,7 +125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c20d09b3ac619264abf3da40829d2c4b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShelfItem
-  itemID: 1
+  itemID: 0
 --- !u!1001 &1054091357672196361
 PrefabInstance:
   m_ObjectHideFlags: 0

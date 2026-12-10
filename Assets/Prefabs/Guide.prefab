@@ -292,7 +292,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2163075362021176120
 RectTransform:
   m_ObjectHideFlags: 0
@@ -364,8 +364,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55a00e5f19c73c14a8f146128d2f73bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CountDownTimer
-  remainigTime: 17
   timerText: {fileID: 0}
+  remainigTime: 17
   End:
     m_PersistentCalls:
       m_Calls:

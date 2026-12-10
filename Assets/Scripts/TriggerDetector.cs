@@ -1,13 +1,19 @@
 using UnityEngine;
 using System;
+using UnityEngine.Events;
 
 public class TriggerDetector : MonoBehaviour
 {
     [SerializeField] private string targetTag = "Document";
 
-    public Action<int> OnDocumentEntered;
+    public UnityEvent OnDocumentEntered;
 
     private void OnTriggerEnter(Collider other)
+    {
+        CountDocument(other);
+    }
+
+    private void CountDocument(Collider other)
     {
         if (other.CompareTag(targetTag))
         {
@@ -19,11 +25,10 @@ public class TriggerDetector : MonoBehaviour
                 if (rb != null)
                 {
                     rb.isKinematic = false;
-                    rb.useGravity = true;
-                    
+                    rb.useGravity = true;    
                 }
                 Destroy(drag);
-                OnDocumentEntered?.Invoke(1);
+                OnDocumentEntered.Invoke();
             }
         }
     }
