@@ -7,11 +7,11 @@ public abstract class Singleton<T> : MonoBehaviour where T : Singleton<T>
     {
         if (Instance != null && Instance != this)
         {
-            Destroy(gameObject);
+            Destroy(this);
             return;
         }
         Instance = (T)this;
-        DontDestroyOnLoad(gameObject); 
+        DontDestroyOnLoad(this); 
     }
 
     

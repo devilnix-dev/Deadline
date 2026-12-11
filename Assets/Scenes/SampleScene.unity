@@ -1615,7 +1615,6 @@ GameObject:
   - component: {fileID: 16736223}
   - component: {fileID: 16736225}
   - component: {fileID: 16736227}
-  - component: {fileID: 16736228}
   - component: {fileID: 16736229}
   - component: {fileID: 16736230}
   m_Layer: 0
@@ -1712,27 +1711,6 @@ MonoBehaviour:
   - {fileID: 275114047}
   - {fileID: 825811389}
   - {fileID: 957196352}
---- !u!114 &16736228
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 16736222}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ac82edb26adb33a4380eec9cc122c2f3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UpgradeButtons
-  upgrades:
-  - {fileID: 11400000, guid: c85c61b993b6ebd41ae577062bcef0bc, type: 2}
-  - {fileID: 11400000, guid: 4ea93b8e85b06f54ca3ce4df5b6b98db, type: 2}
-  - {fileID: 11400000, guid: e67d562752018d846abd545f9fe1ca86, type: 2}
-  - {fileID: 11400000, guid: 7c896e41d5c9a464299c16f5d0e64cb6, type: 2}
-  - {fileID: 11400000, guid: b22e43aa040d2dc46a1cc9b2d6040f43, type: 2}
-  - {fileID: 11400000, guid: ae13c66cb0fe43746a0d799f54c87af2, type: 2}
-  Description: {fileID: 463841656}
-  Price: {fileID: 425004083}
 --- !u!114 &16736229
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23175,17 +23153,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3288525030883282642, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
   m_PrefabInstance: {fileID: 825811387}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &425004083 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5663049302154726622, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
-  m_PrefabInstance: {fileID: 825811387}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 425004081}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &425690044
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25776,17 +25743,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2240948828335527387, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
   m_PrefabInstance: {fileID: 825811387}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &463841656 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7064388439619106900, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
-  m_PrefabInstance: {fileID: 825811387}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 463841654}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &464510651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44296,7 +44252,7 @@ PrefabInstance:
     - target: {fileID: 156995223566690736, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 0}
     - target: {fileID: 156995223566690736, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
       value: 2
@@ -44500,11 +44456,11 @@ PrefabInstance:
     - target: {fileID: 3197234958169080596, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 0}
     - target: {fileID: 3197234958169080596, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 0}
     - target: {fileID: 3197234958169080596, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -44679,60 +44635,108 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.size
-      value: 4
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
-      value: 2
+      value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1521903411}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 463841654}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 425004081}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 425004081}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
-      value: UpdateDecription
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
-      value: UpgradeButtons, Assembly-CSharp
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgument
       value: 
-      objectReference: {fileID: 11400000, guid: e67d562752018d846abd545f9fe1ca86, type: 2}
+      objectReference: {fileID: 0}
+    - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4428724636633734713, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UpgradeInfo, Assembly-CSharp
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.size
-      value: 5
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
-      value: 2
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[4].m_Mode
-      value: 5
+      value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1521903411}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 463841654}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 425004081}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 425004081}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
-      objectReference: {fileID: 463841656}
+      objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
       value: 2
@@ -44742,20 +44746,28 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
-      value: UpdateDecription
+      value: SetActive
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[4].m_MethodName
-      value: set_text
+      value: UpdateDecription
+      objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
-      value: UpgradeButtons, Assembly-CSharp
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
-      value: TMPro.TextMeshProUGUI, Unity.TextMeshPro
+      value: UpgradeButtons, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
@@ -44766,16 +44778,28 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgument
       value: 
       objectReference: {fileID: 11400000, guid: 7c896e41d5c9a464299c16f5d0e64cb6, type: 2}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UpgradeInfo, Assembly-CSharp
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4700332162238727283, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
+      value: UpgradeInfo, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 5355882638148758055, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_TargetGraphic
@@ -44860,7 +44884,7 @@ PrefabInstance:
     - target: {fileID: 7839385725954877803, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 0}
     - target: {fileID: 7839385725954877803, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
       value: 2
@@ -44904,7 +44928,7 @@ PrefabInstance:
     - target: {fileID: 8673776394960115003, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 16736228}
+      objectReference: {fileID: 0}
     - target: {fileID: 8673776394960115003, guid: cc129bc491d523d42ab4a8be462bf2b2, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
       value: 2
@@ -113493,7 +113517,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
-        - m_Target: {fileID: 16736228}
+        - m_Target: {fileID: 0}
           m_TargetAssemblyTypeName: UpgradeButtons, Assembly-CSharp
           m_MethodName: UpdateDecription
           m_Mode: 2

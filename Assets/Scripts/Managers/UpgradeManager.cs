@@ -37,7 +37,7 @@ public class UpgradeManager : Singleton<UpgradeManager>
                     Box.transform.position = BoxCords.position;
                     break;
                 case UpgradeType.Document:
-                    QuotaManager.Instance.documentsPerQuota -= (int)upgrade.value;
+                    QuotaManager.Instance.documentsPerQuota += (int)upgrade.value;
                     break;
                 case UpgradeType.PlayerJump:
                     Controller3D.Instance.m_jumpForce = upgrade.value;
