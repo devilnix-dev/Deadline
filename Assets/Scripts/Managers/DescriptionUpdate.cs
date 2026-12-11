@@ -1,14 +1,14 @@
 using TMPro;
 using UnityEngine;
 
-public class UpgradeButtons : Singleton<UpgradeButtons>
+public class DescriptionUpdate : Singleton<DescriptionUpdate>
 {
     [SerializeField] private UpgradeInfo[] upgrades;
     
     [SerializeField] private TextMeshProUGUI Description;
     [SerializeField] private TextMeshProUGUI Price;
     
-    public void UpdateDecription(UpgradeInfo upgradeInfo)
+    public void UpdateDescription(UpgradeInfo upgradeInfo)
     {
         foreach(UpgradeInfo upd in upgrades)
         {

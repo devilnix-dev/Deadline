@@ -18,6 +18,17 @@ public class DragAndDrop : MonoBehaviour
         rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
     }
 
+    private void FixedUpdate()
+    {
+        if (!isDragging) return;
+        Vector3 desired = GetMouseWorldPos() + offset;
+        targetPos = Vector3.Lerp(targetPos, desired, 1f - Mathf.Exp(-20f * Time.fixedDeltaTime));
+        Vector3 toTarget = targetPos - rb.position;
+        Vector3 desiredVelocity = Vector3.ClampMagnitude(toTarget / Time.fixedDeltaTime, 20f);
+        rb.linearVelocity = desiredVelocity;
+        rb.angularVelocity = Vector3.zero;
+    }
+
     private void OnMouseDown()
     {
         zCoord = cam.WorldToScreenPoint(transform.position).z;
@@ -26,31 +37,12 @@ public class DragAndDrop : MonoBehaviour
 
         isDragging = true;
         rb.useGravity = false;
-        rb.isKinematic = false;
         rb.constraints = RigidbodyConstraints.FreezeRotationZ | RigidbodyConstraints.FreezeRotationX; 
         
     }
-
-
-    private void FixedUpdate()
-    {
-        if (!isDragging) return;
-
-        targetPos = GetMouseWorldPos() + offset;
-
-        Vector3 desired = GetMouseWorldPos() + offset;
-        targetPos = Vector3.Lerp(targetPos, desired, 1f - Mathf.Exp(-20f * Time.fixedDeltaTime));
-
-        Vector3 toTarget = targetPos - rb.position;
-        Vector3 desiredVelocity = Vector3.ClampMagnitude(toTarget / Time.fixedDeltaTime, 20f);
-        rb.linearVelocity = desiredVelocity;
-        rb.angularVelocity = Vector3.zero;
-    }
-
     private void OnMouseUp()
     {
         isDragging = false;
-        rb.isKinematic = false;
         rb.useGravity = true;
         rb.constraints = RigidbodyConstraints.None;
     }

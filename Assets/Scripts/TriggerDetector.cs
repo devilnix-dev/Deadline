@@ -23,11 +23,8 @@ public class TriggerDetector : MonoBehaviour
                 
                 var rb = other.GetComponent<Rigidbody>();
                 if (rb != null)
-                {
-                    rb.isKinematic = false;
                     rb.useGravity = true;    
-                }
-                Destroy(drag);
+                drag.enabled = false;
                 OnDocumentEntered.Invoke();
             }
         }

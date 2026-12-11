@@ -9,14 +9,23 @@ public class ForceSpawn : MonoBehaviour
     [SerializeField] private float maxSpinForce = 1.5f;
     private float force;
     private float spinForce;
+
+    private Rigidbody rb;
     
-    void Awake()
+    private void Awake()
     {
         force = Random.Range(minForce, maxForce);
         spinForce = Random.Range(minSpinForce, maxSpinForce);
-        var rb = GetComponent<Rigidbody>();
-        rb.AddRelativeForce(Vector3.forward * force, ForceMode.Impulse);
-        rb.AddTorque(Random.onUnitSphere * spinForce, ForceMode.Impulse);
+        rb = GetComponent<Rigidbody>();
+
     }
 
+    private void Start()
+    {
+        if (rb != null)
+        {
+            rb.AddRelativeForce(Vector3.forward * force, ForceMode.Impulse);
+            rb.AddTorque(Random.onUnitSphere * spinForce, ForceMode.Impulse);
+        }
+    }
 }

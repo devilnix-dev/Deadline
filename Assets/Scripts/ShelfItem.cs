@@ -2,7 +2,7 @@ using UnityEngine;
 public enum ItemID
 {
     Left,
-    Midle,
+    Middle ,
     Right
 }
 

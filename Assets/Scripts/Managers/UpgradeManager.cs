@@ -27,6 +27,7 @@ public class UpgradeManager : Singleton<UpgradeManager>
         if (purchased.Contains(upgradeInfo)) return false;
         if (TrySpendMoney(upgrade.price))
         {
+            purchased.Add(upgradeInfo);
             switch (upgrade.type)
             {
                 case UpgradeType.ShelfSpeed:         
@@ -48,6 +49,10 @@ public class UpgradeManager : Singleton<UpgradeManager>
                     InteractionManager.Instance.maxObjects = (int)upgrade.value;
                     break;
             }
+        }
+        else
+        {
+            return false;
         }
         return true;
     }

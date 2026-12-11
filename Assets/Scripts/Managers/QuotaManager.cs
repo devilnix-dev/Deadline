@@ -6,10 +6,8 @@ public class QuotaManager : Singleton<QuotaManager>
     [SerializeField] private QuotaInfo quotaInfo;
     [SerializeField] private TextMeshProUGUI documentText;
     [SerializeField] private TextMeshProUGUI quotaText;
+    [SerializeField] private Transform PlayerPos;
     public int CurrentQuota {get{return currentQuota;}}
-
-
-   
     public int CurrentDocuments
     {
         get => currentDocuments;
@@ -19,7 +17,8 @@ public class QuotaManager : Singleton<QuotaManager>
             documentText.text = $"Документов {currentDocuments} из {documentsPerQuota}";
         }
     }
-    public int MaxQuotas { get{ return 5;}}
+
+    public int MaxQuotas { get{ return quotaInfo.MaxQuotas;}}
 
     public int documentsPerQuota;
     public float quotaTime;
@@ -41,7 +40,7 @@ public class QuotaManager : Singleton<QuotaManager>
         }
         if (currentQuota >= MaxQuotas)
         {
-            UIManager.Instance.ShowScreen(ScreenType.GameOver);
+            UIManager.Instance.ShowScreen(ScreenType.GameWin);
             return;
         } 
 
@@ -50,7 +49,7 @@ public class QuotaManager : Singleton<QuotaManager>
     }
     public void StartQuota()
     {
-        Controller3D.Instance.transform.position = new Vector3(16.19f, -0.59f, -5.12f);
+        Controller3D.Instance.transform.position = PlayerPos.position;
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
         documentsPerQuota += quotaInfo.documentsIncrease;

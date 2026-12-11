@@ -15,7 +15,8 @@ public class GameManager : Singleton<GameManager>
         set 
         {
             money = value;
-            moneyText.text = $"$ {money}";
+            if(moneyText != null)
+                moneyText.text = $"$ {money}";
         }
     }
 

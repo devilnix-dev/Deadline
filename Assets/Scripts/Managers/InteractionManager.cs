@@ -1,27 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class InteractionManager : MonoBehaviour
+public class InteractionManager : Singleton<InteractionManager>
 {
     [SerializeField] public int maxObjects = 1;
-    
-    public static InteractionManager Instance { get; private set; }
-
     private readonly HashSet<Spawner> activeObjects = new HashSet<Spawner>();
     private readonly HashSet<Spawner> workoffObjects = new HashSet<Spawner>();
     public bool IsInteractionActive => activeObjects.Count > 0;
     public int ActiveCount => activeObjects.Count;
     public bool IsFull => activeObjects.Count >= maxObjects;
-
-    private void Awake()
-    {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
-        Instance = this;
-    }
 
     public bool TryStartInteraction(Spawner interactable)
     {
