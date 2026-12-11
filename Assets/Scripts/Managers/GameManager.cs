@@ -25,7 +25,7 @@ public class GameManager : Singleton<GameManager>
         get => dogCount;
         set 
         {
-            dogCount += value;
+            dogCount = value;
             if (dogCount >= 3)
             {
                 dogText.color = Color.green;
@@ -38,7 +38,7 @@ public class GameManager : Singleton<GameManager>
         get => wifeCount;
         set 
         {
-            wifeCount += value;
+            wifeCount = value;
             if (wifeCount >= 3)
             {
                 wifeText.color = Color.green;
@@ -51,7 +51,7 @@ public class GameManager : Singleton<GameManager>
         get => childrenCount;
         set 
         {
-            childrenCount += value;
+            childrenCount = value;
             if (childrenCount >= 3)
             {
                 childrenText.color = Color.green;
@@ -68,5 +68,21 @@ public class GameManager : Singleton<GameManager>
     {
         UIManager.Instance.ShowScreen(ScreenType.Guide);
         SceneManager.LoadScene("SampleScene");
+    }
+
+    public void AddItem(string itemTag)
+    {
+        switch(itemTag)
+        {
+            case "Dog":    
+                DogCount+=1;
+                break;
+            case "Wife":
+                WifeCount+=1;
+                break;
+            case "Children":
+                ChildrenCount+=1;
+                break;
+        }
     }
 }

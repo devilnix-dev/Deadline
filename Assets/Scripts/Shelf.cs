@@ -10,6 +10,7 @@ public class Shelf : MonoBehaviour
     [SerializeField] private GameObject PosObj2;
     [SerializeField] private GameObject PosObj3;
 
+    public UnityEvent<string> ItemEntered;
     private void OnTriggerEnter(Collider other)
     {
         ItemCheck(other);
@@ -45,6 +46,7 @@ public class Shelf : MonoBehaviour
                 }
                 drag.enabled = false;
                 rb.constraints = RigidbodyConstraints.FreezeAll;
+                ItemEntered.Invoke(itemTag);
             }
         }
     }

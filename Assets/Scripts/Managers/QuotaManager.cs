@@ -7,26 +7,35 @@ public class QuotaManager : Singleton<QuotaManager>
     [SerializeField] private TextMeshProUGUI documentText;
     [SerializeField] private TextMeshProUGUI quotaText;
     [SerializeField] private Transform PlayerPos;
+    [SerializeField] private CountDownTimer quotaTimer;
     public int CurrentQuota {get{return currentQuota;}}
+    public int MaxQuotas { get{ return quotaInfo.MaxQuotas;}}
     public int CurrentDocuments
     {
         get => currentDocuments;
         set
         {
-            currentDocuments += value;
-            documentText.text = $"Документов {currentDocuments} из {documentsPerQuota}";
+            currentDocuments = value;
+            if (documentText != null)
+                documentText.text = $"Документов {CurrentDocuments} из {documentsPerQuota}";
         }
     }
-
-    public int MaxQuotas { get{ return quotaInfo.MaxQuotas;}}
-
     public int documentsPerQuota;
-    public float quotaTime;
+    public float QuotaTime
+    {
+        get => quotaTime;
+        set{
+            quotaTime = value;
+            quotaTimer.RemainingTime = quotaTime;
+            }
+    }
+    private float quotaTime;
     private int currentDocuments;
-     private int currentQuota = 1;
+    private int currentQuota = 1;
     private void Start()
     {
         quotaTime = quotaInfo.Time;
+        quotaTimer.RemainingTime = quotaTime;
         documentsPerQuota = quotaInfo.documentsPerQuota;
     }
     public void EndQuota()
@@ -53,10 +62,15 @@ public class QuotaManager : Singleton<QuotaManager>
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
         documentsPerQuota += quotaInfo.documentsIncrease;
-        currentDocuments = 0;
+        quotaTimer.RemainingTime = quotaTime;
         CurrentDocuments = 0;
         currentQuota += 1;
         quotaText.text =$"День {currentQuota} из {MaxQuotas}";
         UIManager.Instance.HideScreen(ScreenType.Upgrade);      
     } 
+
+    public void AddDocument(int value)
+    {
+        CurrentDocuments += value;
+    }
 }

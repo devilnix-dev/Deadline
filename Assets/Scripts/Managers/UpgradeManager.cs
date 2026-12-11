@@ -43,7 +43,7 @@ public class UpgradeManager : Singleton<UpgradeManager>
                     Controller3D.Instance.m_jumpForce = upgrade.value;
                     break;
                 case UpgradeType.QuotaTime:
-                    QuotaManager.Instance.quotaTime -= upgrade.value;
+                    QuotaManager.Instance.QuotaTime += upgrade.value;
                     break;
                 case UpgradeType.ShelfsMax:
                     InteractionManager.Instance.maxObjects = (int)upgrade.value;

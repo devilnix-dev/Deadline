@@ -4,7 +4,6 @@ using UnityEngine;
 public class DescriptionUpdate : Singleton<DescriptionUpdate>
 {
     [SerializeField] private UpgradeInfo[] upgrades;
-    
     [SerializeField] private TextMeshProUGUI Description;
     [SerializeField] private TextMeshProUGUI Price;
     

@@ -1677,8 +1677,8 @@ MonoBehaviour:
   documentText: {fileID: 1948019728}
   quotaText: {fileID: 28649713}
   PlayerPos: {fileID: 420057149}
+  quotaTimer: {fileID: 1821790882}
   documentsPerQuota: 0
-  quotaTime: 0
 --- !u!114 &16736226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21897,7 +21897,15 @@ PrefabInstance:
       value: Kids
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: itemTag
+      value: Children
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -21909,7 +21917,15 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 16736226}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -21917,11 +21933,23 @@ PrefabInstance:
       value: UpdateChildren
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: AddItem
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: WinGame, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7196088105107061746, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -46612,7 +46640,15 @@ PrefabInstance:
       value: Dog
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: itemTag
+      value: Dog
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -46628,12 +46664,24 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 16736226}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: UpdateDog
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: AddItem
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: OnItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
@@ -46644,7 +46692,15 @@ PrefabInstance:
       value: WinGame, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7196088105107061746, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -106611,7 +106667,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3783838068129894703, guid: 7e4b3f6660e6a6e459b0dd4309dec0b5, type: 3}
       propertyPath: OnDocumentEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: set_CurrentDocuments
+      value: AddDocument
       objectReference: {fileID: 0}
     - target: {fileID: 3783838068129894703, guid: 7e4b3f6660e6a6e459b0dd4309dec0b5, type: 3}
       propertyPath: OnDocumentEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -112020,7 +112076,15 @@ PrefabInstance:
       value: Wife
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: itemTag
+      value: Wife
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -112032,7 +112096,15 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 16736226}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
@@ -112040,11 +112112,23 @@ PrefabInstance:
       value: UpdateWoman
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: AddItem
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: WinGame, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
       propertyPath: IncreaseObj.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6397412735208306298, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}
+      propertyPath: ItemEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7196088105107061746, guid: b67adcf3667b753408d9264398bdd3f4, type: 3}

@@ -230,6 +230,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeButton
   upgradeInfo: {fileID: 11400000, guid: 4ea93b8e85b06f54ca3ce4df5b6b98db, type: 2}
   nameText: {fileID: 5323793319202314163}
+  descriptionText: {fileID: 7064388439619106900}
+  price: {fileID: 5663049302154726622}
 --- !u!1 &500857677060688517
 GameObject:
   m_ObjectHideFlags: 0
@@ -676,6 +678,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeButton
   upgradeInfo: {fileID: 11400000, guid: c85c61b993b6ebd41ae577062bcef0bc, type: 2}
   nameText: {fileID: 9172506197700203510}
+  descriptionText: {fileID: 7064388439619106900}
+  price: {fileID: 5663049302154726622}
 --- !u!1 &922399117016385510
 GameObject:
   m_ObjectHideFlags: 0
@@ -1376,6 +1380,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeButton
   upgradeInfo: {fileID: 11400000, guid: ae13c66cb0fe43746a0d799f54c87af2, type: 2}
   nameText: {fileID: 6309397676274599608}
+  descriptionText: {fileID: 7064388439619106900}
+  price: {fileID: 5663049302154726622}
 --- !u!1 &3210875779254223831
 GameObject:
   m_ObjectHideFlags: 0
@@ -1818,6 +1824,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeButton
   upgradeInfo: {fileID: 11400000, guid: e67d562752018d846abd545f9fe1ca86, type: 2}
   nameText: {fileID: 1345053596238118711}
+  descriptionText: {fileID: 7064388439619106900}
+  price: {fileID: 5663049302154726622}
 --- !u!1 &3511974663023269708
 GameObject:
   m_ObjectHideFlags: 0
@@ -2410,6 +2418,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeButton
   upgradeInfo: {fileID: 11400000, guid: b22e43aa040d2dc46a1cc9b2d6040f43, type: 2}
   nameText: {fileID: 1536938466101190285}
+  descriptionText: {fileID: 7064388439619106900}
+  price: {fileID: 5663049302154726622}
 --- !u!1 &5861163199613921650
 GameObject:
   m_ObjectHideFlags: 0
@@ -2727,18 +2737,6 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1609160911383926612}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: SetActive
-          m_Mode: 6
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
         - m_Target: {fileID: 2240948828335527387}
           m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
           m_MethodName: SetActive
@@ -2752,6 +2750,18 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
         - m_Target: {fileID: 3288525030883282642}
+          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_MethodName: SetActive
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+        - m_Target: {fileID: 1609160911383926612}
           m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
           m_MethodName: SetActive
           m_Mode: 6
@@ -2777,6 +2787,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeButton
   upgradeInfo: {fileID: 11400000, guid: 7c896e41d5c9a464299c16f5d0e64cb6, type: 2}
   nameText: {fileID: 126166508002919744}
+  descriptionText: {fileID: 7064388439619106900}
+  price: {fileID: 5663049302154726622}
 --- !u!1 &6427670693815387260
 GameObject:
   m_ObjectHideFlags: 0

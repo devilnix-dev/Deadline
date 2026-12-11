@@ -6,8 +6,14 @@ public class CountDownTimer : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI timerText;
     [SerializeField]private float remainingTime;
-    public float RemainingTime {get{return remainingTime;}}
-    private float remainingTimeOriginal;
+    public float RemainingTime 
+    {   
+        get{return remainingTime;}
+        set
+        {
+            remainingTime = value;
+        }
+    }
     private bool isPaused;
     public bool IsPaused
     {
@@ -15,11 +21,6 @@ public class CountDownTimer : MonoBehaviour
         get => isPaused;
     }
     public UnityEvent End;
-
-    private void Awake()
-    {
-        remainingTimeOriginal = remainingTime;
-    }
     private void Update()
     {
         if(!IsPaused)
@@ -27,7 +28,6 @@ public class CountDownTimer : MonoBehaviour
         remainingTime -= Time.deltaTime;
         if (remainingTime < 0)
         {
-            remainingTime = remainingTimeOriginal;
             IsPaused = true;
             End.Invoke();
         }
